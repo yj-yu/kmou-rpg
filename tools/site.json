@@ -1,0 +1,69 @@
+{
+ "school": "국립한국해양대학교",
+ "school_en": "Korea Maritime and Ocean University",
+ "name": "국립한국해양대학교 아치섬 캠퍼스",
+ "name_en": "Korea Maritime and Ocean University, Achi Island campus",
+ "origin": [
+  129.088,
+  35.076
+ ],
+ "bbox": [
+  129.0775,
+  35.069,
+  129.0975,
+  35.083
+ ],
+ "tiles": [
+  3,
+  3
+ ],
+ "campus_relation": null,
+ "campus_way": 761589234,
+ "kinds": [
+  [
+   "dorm",
+   "생활관|기숙사|아라관|가온관|아치관|누리관|dormitory"
+  ],
+  [
+   "food",
+   "식당|카페|cafeteria|restaurant|cafe|복지관|다솜"
+  ],
+  [
+   "library",
+   "도서관|library"
+  ],
+  [
+   "club",
+   "학생회관|체육관|강당|레포츠|기념회관|gym"
+  ],
+  [
+   "admin",
+   "본부|본관|행정|admin"
+  ],
+  [
+   "lab",
+   "연구|실험|센터|암실|산학|institute|lab"
+  ]
+ ],
+ "overrides": {},
+ "campus_ways_extra": [
+  890243649
+ ],
+ "sea": true,
+ "overrides_osm": {
+  "761589260": {
+   "n": "국제교류협력관",
+   "en": "International Cooperation Hall"
+  },
+  "463039412": {
+   "n": "북극해연구센터",
+   "en": "Arctic Ocean Research Center",
+   "k": "lab"
+  },
+  "470919836": {
+   "n": "도서관",
+   "en": "Library",
+   "k": "library"
+  }
+ }
+}
