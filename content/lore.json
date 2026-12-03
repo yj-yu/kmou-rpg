@@ -1,0 +1,98 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {
+   "t": "학교가 통째로 섬 안에 있어요. 아치섬이요. 처음엔 다들 놀라요.",
+   "en": "The whole school sits on an island, Achiseom. Everyone's surprised at first."
+  },
+  {
+   "t": "영도에서 방파제 길 따라 640m쯤 걸어 들어와요. 벽화 보다 보면 금방이에요.",
+   "en": "You walk about 640 meters along the breakwater from Yeongdo. The murals make it go fast."
+  },
+  {
+   "t": "마스코트가 괭이갈매기예요. 진짜 갈매기도 머리 위로 자주 날아다녀요.",
+   "en": "Our mascot is the black-tailed gull. Real ones fly overhead all the time."
+  },
+  {
+   "t": "한나라호는 9천 톤이 넘는 실습선이래요. 가까이서 보면 건물 같아요.",
+   "en": "The training ship Hannara is over 9,000 tons. Up close it looks like a building."
+  },
+  {
+   "t": "실습선이 해마다 번갈아 원양 실습을 나간대요. 그 얘기만 들어도 설레요.",
+   "en": "The training ships take turns sailing abroad each year. Just hearing about it gets me excited."
+  },
+  {
+   "t": "파도 소리가 커서 방파제 길에선 이어폰이 필요 없어요.",
+   "en": "The waves are so loud on the breakwater road that you don't need earphones."
+  },
+  {
+   "t": "아치해변에서 바다 보며 멍 때리는 게 제 공강 루틴이에요.",
+   "en": "Zoning out at the sea on Achi Beach is my free period routine."
+  },
+  {
+   "t": "영도 옛 이름이 절영도래요. 말이 너무 빨라서 그림자도 안 보였대요.",
+   "en": "Yeongdo's old name was Jeoryeongdo. The horses were so fast you couldn't see their shadows."
+  },
+  {
+   "t": "근처에 국립해양박물관이 있어요. 과제 핑계로 자주 가요.",
+   "en": "The National Maritime Museum is nearby. I use assignments as an excuse to go."
+  },
+  {
+   "t": "학교가 이사를 여러 번 했대요. 진해, 인천, 군산을 거쳐 여기까지 왔대요.",
+   "en": "The school moved a lot: Jinhae, Incheon, Gunsan, and finally here."
+  },
+  {
+   "t": "이 섬에서 2천 년쯤 된 조개더미가 나왔대요. 옛날 사람들도 바다 앞에 살았네요.",
+   "en": "A shell mound about 2,000 years old was found on this island. People lived by the sea back then too."
+  },
+  {
+   "t": "안개 낀 아침엔 섬이 바다 위에 둥둥 떠 있는 것 같아요.",
+   "en": "On foggy mornings the island seems to float on the water."
+  },
+  {
+   "t": "2023년에 이름 앞에 '국립'이 붙었대요. 명함 바꿀 일이 생겼죠.",
+   "en": "In 2023 'National' was added to the name. Time for new business cards."
+  },
+  {
+   "t": "배가 지나가는 걸 보면 저도 모르게 몇 톤일지 세고 있어요.",
+   "en": "When a ship passes, I catch myself guessing its tonnage."
+  }
+ ],
+ "near": [
+  {
+   "rx": "대학본부",
+   "t": "대학본부 자리에서 옛날 조개더미가 나왔대요. 발밑이 유적이에요.",
+   "en": "An ancient shell mound was found where the administration building stands. History right under your feet."
+  },
+  {
+   "rx": "도서관",
+   "t": "도서관 창밖으로 바다가 보이면 공부가 잘될 것 같다가도 멍해져요.",
+   "en": "Seeing the sea from the library, I think I'll focus, then I just space out."
+  },
+  {
+   "rx": "해사대학",
+   "t": "해사대학 근처는 제복 입은 친구들이 많아서 분위기가 달라요.",
+   "en": "Around the College of Maritime Sciences there are lots of uniforms, so the mood is different."
+  },
+  {
+   "rx": "승선생활관",
+   "t": "승선생활관은 아침이 빨라요. 저는 아직 적응 중이에요.",
+   "en": "Mornings start early at the cadet dorm. I'm still adjusting."
+  },
+  {
+   "rx": "학생회관",
+   "t": "학생회관에서 밥 먹고 바다 보며 걷는 게 점심 코스예요.",
+   "en": "Lunch at the Student Center, then a walk by the sea. That's my midday course."
+  },
+  {
+   "rx": "체육관|레포츠센터",
+   "t": "운동 끝나고 나오면 바닷바람이 땀을 금방 식혀 줘요.",
+   "en": "After a workout the sea breeze cools you right down."
+  },
+  {
+   "rx": "대강당",
+   "t": "대강당에 행사 있는 날엔 섬 전체가 들썩이는 것 같아요.",
+   "en": "When there's an event in the Auditorium, the whole island seems to buzz."
+  }
+ ]
+}
