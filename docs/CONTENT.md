@@ -10,3 +10,7 @@
 | 한나라호 9,196톤 2019년 명명식, 이전 배 3,640톤, 한바다호 6,686톤, 자매선 | 위키트리 2019(wikitree.co.kr/articles/406013) |
 | 건물, 길, 해안선, 명소 이름(아치해변, 잔디광장, 운동장) | OpenStreetMap contributors (ODbL), 2026-12-03 받음 |
 | 고도 | Mapzen Terrain Tiles on AWS |
+| 조도(아치섬) 패총이 대학본부 자리, 1973년 학교 터 선정과 긴급 발굴, 빗살무늬토기 | 한국민족문화대백과사전 「조도 패총」 https://encykorea.aks.ac.kr/Article/E0051673 |
+| 1947년 인천에서 군산, 1953년 부산 거제동, 1955년 UNKRA 지원 동삼동 새 건물, 1974년 6월 현 위치, 실습선 해양호와 아치호 | 한국어 위키백과 「국립한국해양대학교」 https://ko.wikipedia.org/wiki/국립한국해양대학교 |
+| 영도의 옛 이름 절영도와 유래 | 한국민족문화대백과사전 「영도」 https://encykorea.aks.ac.kr/Article/E0037296 |
+| 국립해양박물관 2012년 7월 9일 개관, 동삼동 | 영어 위키백과 https://en.wikipedia.org/wiki/National_Maritime_Museum_of_Korea |
