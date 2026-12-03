@@ -94,5 +94,132 @@
    "t": "대강당에 행사 있는 날엔 섬 전체가 들썩이는 것 같아요.",
    "en": "When there's an event in the Auditorium, the whole island seems to buzz."
   }
+ ],
+ "seasons": [
+  {
+   "id": "start",
+   "months": [
+    3
+   ],
+   "icon": "🎒",
+   "t": "새 학기 시작",
+   "en": "New semester",
+   "hint": "학생회관에서 새내기 안내 받기",
+   "hintEn": "Get freshman info at the Student Center",
+   "rx": "학생회관",
+   "xp": 50,
+   "say": "개강하면 방파제 길에 아침마다 등굣길 행렬이 생겨요.",
+   "sayEn": "Once classes start, a morning parade forms on the breakwater road."
+  },
+  {
+   "id": "mid",
+   "months": [
+    4,
+    10
+   ],
+   "icon": "📝",
+   "t": "중간고사",
+   "en": "Midterms",
+   "hint": "도서관 신관에서 자리 잡기",
+   "hintEn": "Get a seat in the new library building",
+   "rx": "도서관 신관",
+   "xp": 60,
+   "say": "중간고사 때는 바다 보이는 창가 자리부터 차요.",
+   "sayEn": "During midterms the sea-view window seats go first."
+  },
+  {
+   "id": "fest",
+   "months": [
+    5
+   ],
+   "icon": "🎉",
+   "t": "축제 주간",
+   "en": "Festival week",
+   "hint": "대강당 쪽 행사 구경 가기",
+   "hintEn": "Go see what's on at the Auditorium",
+   "rx": "대강당",
+   "xp": 60,
+   "say": "축제 주간이라 섬 전체에 노랫소리가 울려요.",
+   "sayEn": "Festival week, and singing echoes across the whole island."
+  },
+  {
+   "id": "final",
+   "months": [
+    6,
+    12
+   ],
+   "icon": "📚",
+   "t": "기말고사",
+   "en": "Finals",
+   "hint": "강의동 빈 강의실에서 마지막 정리",
+   "hintEn": "Do a final review in an empty lecture room",
+   "kind": "lecture",
+   "xp": 60,
+   "say": "기말 기간엔 괭이갈매기 우는 소리도 알람처럼 들려요.",
+   "sayEn": "During finals even the gulls sound like an alarm clock."
+  },
+  {
+   "id": "summer",
+   "months": [
+    7,
+    8
+   ],
+   "icon": "🚢",
+   "t": "여름방학",
+   "en": "Summer break",
+   "hint": "해사대학관 들러 실습 이야기 듣기",
+   "hintEn": "Visit the Maritime College and hear about training at sea",
+   "rx": "해사대학",
+   "xp": 60,
+   "say": "방학이 되면 실습선 탄 친구들 소식을 사진으로만 받아요.",
+   "sayEn": "Over break I only hear from friends on the training ship through photos."
+  },
+  {
+   "id": "sem2",
+   "months": [
+    9
+   ],
+   "icon": "🗓️",
+   "t": "2학기 개강",
+   "en": "Fall semester begins",
+   "hint": "대학본부 들러 서류 챙기기",
+   "hintEn": "Pick up paperwork at the administration building",
+   "rx": "대학본부",
+   "xp": 50,
+   "say": "2학기 시작하니 승선생활관 아침이 다시 빨라졌어요.",
+   "sayEn": "Fall semester's here, and mornings at the cadet dorm start early again."
+  },
+  {
+   "id": "founding",
+   "months": [
+    11
+   ],
+   "icon": "⚓",
+   "t": "개교한 달",
+   "en": "Founding month",
+   "hint": "개교50주년 기념회관 가 보기",
+   "hintEn": "Visit the 50th Anniversary Memorial Hall",
+   "rx": "개교50주년",
+   "xp": 70,
+   "say": "학교가 1945년 11월에 진해에서 문을 열었대요. 이사를 참 많이 다녔죠.",
+   "sayEn": "The school opened in Jinhae in November 1945. It moved a lot after that."
+  },
+  {
+   "id": "winter",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "icon": "❄️",
+   "t": "겨울방학과 졸업",
+   "en": "Winter break and graduation",
+   "hint": "아치관 앞에서 바다 바라보기",
+   "hintEn": "Look out at the sea by Achi Hall",
+   "rx": "아치관",
+   "xp": 50,
+   "say": "겨울 방파제 길은 바람이 세서 모자를 꼭 잡고 걸어요.",
+   "sayEn": "The breakwater road is so windy in winter you hold on to your hat."
+  }
  ]
 }
