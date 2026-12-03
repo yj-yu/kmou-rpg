@@ -193,3 +193,13 @@ window.SCHOOL.landmarks = [
  {"id": "ship", "kind": "ship", "at": [102.5, 338.6], "name": ["실습선", "Training Ship"], "about": ["바다 위 캠퍼스답게 부두에 실습선이 들어와 있어요. 해양대생은 이런 배에서 항해를 배워요.", "Fitting for an island campus, a training ship is in port. Students learn seamanship on ships like this."], "rot": 113, "model": "models/landmarks/ship.json", "ml": 100, "mrot": -90},
  {"id": "anchor", "kind": "anchor", "at": [0, 175], "name": ["닻 조형물", "Anchor Monument"], "about": ["바다로 나가는 학교를 상징하는 닻. 게임에서 세운 조형물이에요.", "An anchor for a school that sails out to sea. A monument made for the game."]}
 ];
+
+/* 교내 셔틀(공용 school-routes.js): loop는 campus-traffic.js 의 고리 이름, stops는 [id, 한국어, English, 건물 이름, 건물이 없을 때 [x, z], 길에서 물러설 거리] */
+window.SCHOOL.shuttle = Object.assign({ loop: "east", stops: [
+    ["union", "학생회관", "Student Center", "학생회관", null, 3.5],
+    ["hq", "대학본부", "Administration Building", "대학본부", null, 3.5],
+    ["gym", "실내체육관", "Indoor Gym", "한국해양대학교 실내체육관", null, 3.5],
+    ["hall50", "개교50주년 기념회관", "50th Anniversary Hall", "개교50주년 기념회관", null, 3.5],
+    ["res", "종합연구관", "Research Building", "종합연구관", null, 3.5],
+    ["eng2", "공대2호관", "Engineering Bldg 2", "공대2호관", null, 3.5]
+  ] }, window.SCHOOL.shuttle || {});
