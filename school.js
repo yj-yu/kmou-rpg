@@ -203,3 +203,5 @@ window.SCHOOL.shuttle = Object.assign({ loop: "east", name: ["교내 순환 셔�
     ["res", "종합연구관", "Research Building", "종합연구관", null, 3.5],
     ["eng2", "공대2호관", "Engineering Bldg 2", "공대2호관", null, 3.5]
   ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["돼지국밥", "Pork and rice soup", "🍲", 1.14, 190], ["고등어구이 정식", "Grilled mackerel set", "🐟", 1.13, 170]];
