@@ -21,3 +21,4 @@
 | --- | --- |
 | 1919년 진해 해원양성소, 1956년 문교부 소속 한국해양대학, 실습선 번갈아 해외 원양 실습 | 한국민족문화대백과사전 「한국해양대학교」 https://encykorea.aks.ac.kr/Article/E0061471 |
 | 단과대학 5개 | 한국어 위키백과 「국립한국해양대학교」 https://ko.wikipedia.org/wiki/국립한국해양대학교 |
+| 2026년 아치 海스티벌(10월 28~29일, 주민과 함께), 게임 속 이달의 행사 | https://www.gukjenews.com/news/articleView.html?idxno=3734004 |

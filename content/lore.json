@@ -130,11 +130,11 @@
   {
    "id": "fest",
    "months": [
-    5
+    10
    ],
    "icon": "🎉",
-   "t": "축제 주간",
-   "en": "Festival week",
+   "t": "아치 海스티벌",
+   "en": "Archi Haestival",
    "hint": "대강당 쪽 행사 구경 가기",
    "hintEn": "Go see what's on at the Auditorium",
    "rx": "대강당",
