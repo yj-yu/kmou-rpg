@@ -30,6 +30,8 @@ if CFG.get('campus_relation'):
     get(f"https://api.openstreetmap.org/api/0.6/relation/{CFG['campus_relation']}/full", os.path.join(RAW, 'campus.osm'))
 elif CFG.get('campus_way'):
     get(f"https://api.openstreetmap.org/api/0.6/way/{CFG['campus_way']}/full", os.path.join(RAW, 'campus.osm'))
+for i, w in enumerate(CFG.get('campus_ways_extra') or []):  # 캠퍼스가 여러 조각일 때(예: 해양대 혁신지구캠퍼스)
+    get(f"https://api.openstreetmap.org/api/0.6/way/{w}/full", os.path.join(RAW, f'campus{i + 2}.osm'))
 
 Z = 15
 def tile(lon, lat):

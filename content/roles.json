@@ -1,64 +1,112 @@
 {
- "note": "공용 뼈대 역할. 실제 캠퍼스 지도를 맞출 때 학교 명소와 건물 이름으로 바꾼다. 실존 인물 이름 금지.",
+ "note": "해양대 아치섬 캠퍼스 명소와 역할. 명소 좌표는 campus.json 이름(area)이나 건물 앞(near), 정상(peak)으로 찾는다. 실존 인물 이름 금지.",
  "spots": [
   {
    "id": "gate",
    "n": "정문",
    "r": 24,
-   "d": "학교로 들어서는 첫 문. 여기서부터 캠퍼스 여행이 시작된다.",
+   "d": "한림제 방파제 길이 섬에 닿는 곳. 여기서부터 아치섬이다.",
    "en": {
     "n": "Main Gate",
-    "d": "The first gate into school. The campus trip starts here."
+    "d": "Where the breakwater road reaches the island. Achi Island starts here."
    },
    "c": [
-    324,
-    588
+    -168,
+    168
    ]
   },
   {
-   "id": "pond",
-   "n": "캠퍼스 연못",
-   "r": 28,
-   "d": "캠퍼스 한가운데 물가. 벤치는 늘 누군가 차지하고 있다.",
+   "id": "breakwater",
+   "n": "한림제 방파제 길",
+   "r": 30,
+   "d": "영도와 아치섬을 잇는 약 640m 방파제 길. 1974년에 놓였고 2012년에 이름이 생겼다. 학생들이 그린 벽화가 있다.",
    "en": {
-    "n": "Campus Pond",
-    "d": "Water in the middle of campus. Someone always has the benches."
+    "n": "Hallimje Breakwater Road",
+    "d": "About 640 m of breakwater road joining Yeongdo and Achi Island. Built in 1974 and named in 2012. Students painted murals along it."
    },
    "c": [
-    150,
-    -60
+    -262,
+    222
+   ]
+  },
+  {
+   "id": "lawn",
+   "n": "잔디광장",
+   "r": 30,
+   "d": "도서관 앞 잔디밭. 바닷바람이 그대로 불어온다.",
+   "en": {
+    "n": "The Lawn",
+    "d": "The lawn by the library. The sea breeze comes straight in."
+   },
+   "c": [
+    -10,
+    43
    ],
-   "area": "일청담"
+   "area": "한국해양대학교 잔디광장"
+  },
+  {
+   "id": "pier",
+   "n": "실습선 부두",
+   "r": 28,
+   "d": "실습선이 드나드는 부두. 배를 빌려 바다에 나가거나 낚싯대를 드리울 수 있다.",
+   "en": {
+    "n": "Training Ship Pier",
+    "d": "Where the training ships come and go. Rent a boat or drop a fishing line here."
+   },
+   "c": [
+    -34,
+    -111
+   ]
   },
   {
    "id": "field",
-   "n": "대운동장",
+   "n": "운동장",
    "r": 40,
-   "d": "체육대회 날이면 학과 깃발이 줄지어 서는 운동장.",
+   "d": "바다를 끼고 있는 운동장. 공이 담장을 넘으면 정말 바다로 갈 수도 있다.",
    "en": {
-    "n": "Main Field",
-    "d": "On sports day, department flags line up along this field."
+    "n": "Sports Field",
+    "d": "A field right by the sea. Kick it over the fence and the ball might really end up in the water."
    },
    "c": [
-    0,
-    0
+    -26,
+    247
    ],
-   "area": "대운동장 (Main Playground)"
+   "area": "운동장"
   },
   {
-   "id": "park",
-   "n": "잔디 광장",
+   "id": "beach",
+   "n": "아치해변",
    "r": 30,
-   "d": "잔디밭과 나무 그늘. 점심 먹고 잠깐 눕기 좋은 곳.",
+   "d": "섬 동쪽 작은 바닷가. 파도 소리를 들으며 쉬어 가는 곳.",
    "en": {
-    "n": "The Lawn",
-    "d": "Lawn and shade trees. A good place for a short lie-down after lunch."
+    "n": "Achi Beach",
+    "d": "A small beach on the east side of the island. A place to rest to the sound of waves."
    },
    "c": [
-    0,
-    0
+    293,
+    86
    ],
-   "area": "KNU 센트럴파크"
+   "area": "아치해변"
+  },
+  {
+   "id": "peak",
+   "n": "아치섬 꼭대기",
+   "r": 30,
+   "d": "섬 동쪽 언덕 꼭대기. 부산항과 오가는 배가 한눈에 보인다.",
+   "en": {
+    "n": "Achi Island Summit",
+    "d": "Top of the hill on the east of the island. Busan Port and passing ships in one view."
+   },
+   "c": [
+    535,
+    -242
+   ],
+   "peak": [
+    300,
+    -600,
+    900,
+    100
+   ]
   }
  ],
  "roles": [
@@ -66,49 +114,108 @@
    "id": "fresh",
    "icon": "🎒",
    "n": "새내기",
-   "d": "입학 첫 주. 해양대 캠퍼스를 익힌다.",
+   "d": "입학 첫 주. 섬 캠퍼스를 익힌다.",
    "color": "#1a5fb4",
    "xp": 150,
    "en": {
     "n": "Freshman",
-    "d": "Your first week. Learn the KMOU campus."
+    "d": "Your first week. Learn the island campus."
    },
    "steps": [
     {
-     "spot": "gate",
      "t": "정문에서 출발하기",
-     "say": "입학 첫 주. 오늘은 지도 앱 없이 걸어 보기로 한다.",
+     "say": "방파제 길을 건너왔더니 벌써 바다 냄새가 난다.",
      "en": {
       "t": "Start at the Main Gate",
-      "say": "First week of school. Today you try walking without a map app."
-     }
+      "say": "After crossing the breakwater road, you can already smell the sea."
+     },
+     "spot": "gate"
     },
     {
-     "b": "본관",
-     "t": "본관에서 학생증 받기(E)",
+     "t": "대학본부에서 학생증 받기(E)",
      "say": "창구 앞 줄이 길다. 직원분이 하나하나 웃으며 사진을 확인해 준다.",
      "en": {
-      "t": "Pick up your student ID at the main building (E)",
+      "t": "Pick up your student ID at the Administration Building (E)",
       "say": "The line is long. The staff check each photo with a smile."
-     }
+     },
+     "b": "대학본부"
     },
     {
-     "spot": "pond",
-     "t": "캠퍼스 연못에서 잠깐 쉬기",
-     "say": "벤치에 앉아 받은 동아리 전단을 한 장씩 넘겨 본다.",
+     "t": "잔디광장에서 잠깐 쉬기",
+     "say": "받은 동아리 전단이 바닷바람에 날아갈 뻔한다.",
      "en": {
-      "t": "Take a break at the campus pond",
-      "say": "On a bench you flip through the club flyers you collected."
-     }
+      "t": "Take a break on the lawn",
+      "say": "The club flyers you collected nearly blow away in the sea breeze."
+     },
+     "spot": "lawn"
     },
     {
-     "spot": "park",
-     "t": "잔디 광장에서 동기 만나기",
+     "t": "다솜회관에서 첫 점심(E)",
+     "say": "식판을 들고 창가에 앉으니 바다가 보인다. 섬 캠퍼스 실감.",
+     "en": {
+      "t": "First lunch at Dasom Hall (E)",
+      "say": "You sit by the window with your tray and see the sea. Island campus, for real."
+     },
+     "b": "다솜회관"
+    },
+    {
+     "t": "아치해변에서 동기 만나기",
      "say": "처음 보는 얼굴인데 같은 수업을 듣는다. 이름을 주고받는다.",
      "en": {
-      "t": "Meet classmates on the lawn",
+      "t": "Meet classmates at Achi Beach",
       "say": "New faces, same classes. You trade names."
-     }
+     },
+     "spot": "beach"
+    }
+   ]
+  },
+  {
+   "id": "cadet",
+   "icon": "⚓",
+   "n": "해사대 실습생",
+   "d": "승선 실습 출항 날. 실습선에 오르기 전 할 일이 많다.",
+   "color": "#0b3d6b",
+   "xp": 170,
+   "en": {
+    "n": "Maritime Cadet",
+    "d": "Departure day for shipboard training. Lots to do before boarding."
+   },
+   "steps": [
+    {
+     "t": "승선생활관에서 짐 챙기기(E)",
+     "say": "제복 다림질은 어제 끝냈다. 체크리스트를 한 번 더 본다.",
+     "en": {
+      "t": "Pack up at the Cadet Dorm (E)",
+      "say": "You ironed the uniform last night. One more look at the checklist."
+     },
+     "b": "한국해양대학교 승선생활관"
+    },
+    {
+     "t": "한림제 방파제 길 건너기",
+     "say": "벽화 앞을 지나며 동기들과 발을 맞춘다.",
+     "en": {
+      "t": "Cross the Hallimje breakwater road",
+      "say": "Past the murals, you fall into step with your classmates."
+     },
+     "spot": "breakwater"
+    },
+    {
+     "t": "해사대학관에서 출항 전 교육(E)",
+     "say": "항해 당직 순서와 비상 집합 위치를 다시 익힌다.",
+     "en": {
+      "t": "Pre-departure briefing at the Maritime College (E)",
+      "say": "You go over the watch rotation and muster stations again."
+     },
+     "b": "해사대학관"
+    },
+    {
+     "t": "실습선 부두에서 승선하기",
+     "say": "트랩을 오르니 배가 생각보다 훨씬 크다.",
+     "en": {
+      "t": "Board at the training ship pier",
+      "say": "Up the gangway, the ship is much bigger than you expected."
+     },
+     "spot": "pier"
     }
    ]
   },
@@ -125,31 +232,40 @@
    },
    "steps": [
     {
-     "spot": "gate",
      "t": "정문에서 출근하기",
-     "say": "밤새 돌린 실험이 끝났다는 알림이 왔다. 발걸음이 빨라진다.",
+     "say": "밤새 돌린 시뮬레이션이 끝났다는 알림이 왔다. 발걸음이 빨라진다.",
      "en": {
       "t": "Commute in through the main gate",
-      "say": "A notification says the overnight run finished. You walk faster."
-     }
+      "say": "A notification says the overnight simulation finished. You walk faster."
+     },
+     "spot": "gate"
     },
     {
-     "b": "본관",
-     "t": "본관에서 연구비 서류 내기(E)",
-     "say": "서류 한 장에 도장 세 개. 담당 선생님이 빠진 칸을 짚어 준다.",
+     "t": "종합연구관에서 결과 확인(E)",
+     "say": "그래프 하나가 이상하다. 다행히 단위 실수였다.",
      "en": {
-      "t": "Hand in grant paperwork at the main building (E)",
-      "say": "Three stamps on one form. The officer points out the blank you missed."
-     }
+      "t": "Check results at the Research Building (E)",
+      "say": "One graph looks off. Luckily it was just a unit mix-up."
+     },
+     "b": "종합연구관"
     },
     {
-     "spot": "park",
-     "t": "잔디 광장에서 머리 식히기",
-     "say": "바람을 쐬니 막혔던 문제의 실마리가 하나 떠오른다.",
+     "t": "도서관에서 참고문헌 찾기(E)",
+     "say": "찾던 학회지가 서가 맨 아래 칸에 얌전히 꽂혀 있다.",
      "en": {
-      "t": "Clear your head on the lawn",
-      "say": "Some fresh air, and a lead on the stuck problem comes to you."
-     }
+      "t": "Find references at the library (E)",
+      "say": "The journal you wanted is sitting quietly on the bottom shelf."
+     },
+     "b": "한국해양대학교 도서관 신관"
+    },
+    {
+     "t": "아치섬 꼭대기에서 머리 식히기",
+     "say": "배들이 항구를 드나드는 걸 보다 보니 막혔던 문장이 풀린다.",
+     "en": {
+      "t": "Clear your head at the island summit",
+      "say": "Watching ships come and go, the stuck sentence finally untangles."
+     },
+     "spot": "peak"
     }
    ]
   },
@@ -157,81 +273,49 @@
    "id": "staff",
    "icon": "🗂️",
    "n": "교직원",
-   "d": "행사 날. 보이지 않는 곳에서 학교가 굴러가게 만든다.",
+   "d": "입학식 날. 보이지 않는 곳에서 행사가 굴러가게 만든다.",
    "color": "#2f6f4f",
    "xp": 150,
    "en": {
     "n": "University Staff",
-    "d": "Event day. You keep the school running from behind the scenes."
+    "d": "Entrance ceremony day. You keep the event running from behind the scenes."
    },
    "steps": [
     {
-     "b": "본관",
-     "t": "본관에서 행사 준비 회의(E)",
-     "say": "좌석 배치, 안내판, 비 올 때 동선까지. 회의록이 세 장째다.",
+     "t": "대학본부에서 행사 준비 회의(E)",
+     "say": "좌석 배치, 안내판, 바람 센 날 동선까지. 회의록이 세 장째다.",
      "en": {
-      "t": "Event prep meeting at the main building (E)",
-      "say": "Seating, signs, even a rain plan. The minutes are on page three."
-     }
+      "t": "Event prep meeting at the Administration Building (E)",
+      "say": "Seating, signs, even a plan for windy days. The minutes are on page three."
+     },
+     "b": "대학본부"
     },
     {
-     "spot": "gate",
      "t": "정문 안내판 확인",
-     "say": "방문객이 헤매지 않게 화살표 방향을 하나 고쳐 단다.",
+     "say": "방문객이 방파제 길에서 헤매지 않게 화살표를 하나 더 붙인다.",
      "en": {
-      "t": "Check the signs at the Main Gate",
-      "say": "You fix one arrow so visitors won't get lost."
-     }
+      "t": "Check the signs at the main gate",
+      "say": "You add one more arrow so visitors don't get lost on the breakwater road."
+     },
+     "spot": "gate"
     },
     {
-     "spot": "field",
-     "t": "대운동장 무대 점검",
-     "say": "마이크 테스트, 하나 둘. 행사는 별일 없이 끝났다. 별일 없게 만드는 게 가장 큰 일이었다.",
+     "t": "대강당 음향 점검(E)",
+     "say": "마이크 하나가 지직거린다. 배터리를 갈아 끼우니 조용해진다.",
      "en": {
-      "t": "Check the stage at the main field",
-      "say": "Mic check, one, two. The event ended without a hitch. Making it hitch-free was the real job."
-     }
-    }
-   ]
-  },
-  {
-   "id": "walker",
-   "icon": "👟",
-   "n": "저녁 산책객",
-   "d": "동네 주민. 저녁마다 캠퍼스를 한 바퀴 돈다.",
-   "color": "#c0562b",
-   "xp": 140,
-   "en": {
-    "n": "Evening Walker",
-    "d": "A neighbor who loops the campus every evening."
-   },
-   "steps": [
-    {
-     "spot": "gate",
-     "t": "정문으로 들어서기",
-     "say": "퇴근길에 운동화를 갈아 신고 캠퍼스로 들어선다.",
-     "en": {
-      "t": "Enter through the main gate",
-      "say": "On the way home from work you switch to sneakers and walk in."
-     }
+      "t": "Sound check at the auditorium (E)",
+      "say": "One mic crackles. A fresh battery fixes it."
+     },
+     "b": "대강당"
     },
     {
-     "spot": "pond",
-     "t": "캠퍼스 연못 한 바퀴",
-     "say": "물가에 비친 가로등 불빛이 흔들린다.",
+     "t": "운동장에서 단체 사진 자리 잡기",
+     "say": "바다를 배경으로 서니 사진이 저절로 잘 나온다.",
      "en": {
-      "t": "One lap of the campus pond",
-      "say": "Streetlights shimmer on the water."
-     }
-    },
-    {
-     "spot": "field",
-     "t": "대운동장에서 마무리 걷기",
-     "say": "트랙 위로 해가 진다. 오늘도 만 보를 넘겼다.",
-     "en": {
-      "t": "Finish with a walk at the main field",
-      "say": "The sun sets over the track. Another ten thousand steps."
-     }
+      "t": "Set up the group photo on the field",
+      "say": "With the sea behind everyone, the photo looks good on its own."
+     },
+     "spot": "field"
     }
    ]
   }

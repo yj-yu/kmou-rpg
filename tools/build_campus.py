@@ -18,7 +18,7 @@ KX = 111320 * math.cos(math.radians(LAT0)); KY = 110574
 def P(lon, lat): return [round((lon - LON0) * KX, 1), round(-(lat - LAT0) * KY, 1)]
 
 nodes = {}; ways = {}; rels = {}
-for fn in sorted(glob.glob(os.path.join(RAW, 'osm', 't*.osm'))) + glob.glob(os.path.join(RAW, 'campus.osm')):
+for fn in sorted(glob.glob(os.path.join(RAW, 'osm', 't*.osm'))) + glob.glob(os.path.join(RAW, 'campus*.osm')):
     r = ET.parse(fn).getroot()
     for n in r.iter('node'):
         nodes[n.get('id')] = (float(n.get('lon')), float(n.get('lat')), {t.get('k'): t.get('v') for t in n.findall('tag')})
@@ -60,6 +60,42 @@ HA = np.array([[elev(W + (E - W) * c / G, N + (S - N) * r / G) for c in range(G 
 # Terrarium 타일에는 가끔 구멍(-100m 같은 튀는 값)이 있다: 3x3 중앙값과 15m 넘게 다르면 중앙값으로
 pad = np.pad(HA, 1, mode='edge'); med = np.median(np.stack([pad[i:i + G + 1, j:j + G + 1] for i in range(3) for j in range(3)]), axis=0)
 spk = np.abs(HA - med) > 15; HA[spk] = med[spk]; print('dem spikes fixed', int(spk.sum()))
+# 바다(site.json "sea"): OSM 해안선(natural=coastline, 진행 방향 왼쪽이 땅)에서 가장 가까운 선분의 어느 쪽인지로 땅과 바다를 가른다.
+# 바다 칸은 해저 -3m, 땅 칸은 최소 1.2m(고도 타일의 해안 번짐을 막음). 게임은 해수면 0 높이에 물 판을 깐다.
+sea_mask = None
+if CFG.get('sea'):
+    segs = []
+    for wid, (ids, tags) in ways.items():
+        if tags.get('natural') == 'coastline':
+            cs = coords(ids)
+            segs += [(cs[i], cs[i + 1]) for i in range(len(cs) - 1)]
+    kx = math.cos(math.radians(LAT0))
+    def is_sea(lon, lat):
+        best = 1e18; side = 0
+        for (ax, ay), (bx, by) in segs:
+            dx, dy = (bx - ax) * kx, by - ay; px, py = (lon - ax) * kx, lat - ay
+            l2 = dx * dx + dy * dy or 1e-18; t = max(0, min(1, (px * dx + py * dy) / l2))
+            ex, ey = px - dx * t, py - dy * t; d = ex * ex + ey * ey
+            if d < best - 1e-16: best = d; side = dx * py - dy * px
+            elif abs(d - best) <= 1e-16 and abs(dx * py - dy * px) > abs(side): side = dx * py - dy * px
+        return side < 0
+    sea_mask = np.array([[is_sea(W + (E - W) * c / G, N + (S - N) * r / G) for c in range(G + 1)] for r in range(G + 1)])
+    # 바다 위를 지나는 차도(아치섬 진입 방파제 길 같은 둑길)는 땅으로: 길 중심에서 14m 안 바다 칸을 2.5m 둑으로
+    for wid, (ids, tags) in ways.items():
+        if tags.get('highway') in ('primary', 'secondary', 'tertiary', 'residential', 'unclassified', 'service', 'living_street', 'pedestrian', 'footway') and tags.get('bridge') != 'yes':
+            cs = coords(ids)
+            for (ax, ay), (bx, by) in zip(cs, cs[1:]):
+                L = math.hypot((bx - ax) * KX, (by - ay) * KY); k = max(1, int(L / 3))
+                for i in range(k + 1):
+                    lon = ax + (bx - ax) * i / k; lat = ay + (by - ay) * i / k
+                    c = (lon - W) / (E - W) * G; r = (N - lat) / (N - S) * G
+                    rad = 14 / ((E - W) * KX / G)
+                    for rr in range(int(r - rad), int(r + rad) + 2):
+                        for cc in range(int(c - rad), int(c + rad) + 2):
+                            if 0 <= rr <= G and 0 <= cc <= G and math.hypot(rr - r, cc - c) <= rad and sea_mask[rr, cc]:
+                                sea_mask[rr, cc] = False; HA[rr, cc] = 2.5
+    HA = np.where(sea_mask, -3.0, np.maximum(HA, 1.2))
+    print('sea cells', int(sea_mask.sum()), 'of', sea_mask.size, 'coast segs', len(segs))
 hm = [round(float(v), 1) for v in HA.flatten()]
 
 # ── 캠퍼스 경계
@@ -68,6 +104,7 @@ if CFG.get('campus_relation') and str(CFG['campus_relation']) in rels:
     cb = [[P(*c) for c in coords(r)] for r in rings(rels[str(CFG['campus_relation'])])]
 elif CFG.get('campus_way') and str(CFG['campus_way']) in ways:
     cb = [[P(*c) for c in coords(ways[str(CFG['campus_way'])][0])]]
+    cb += [[P(*c) for c in coords(ways[str(w)][0])] for w in CFG.get('campus_ways_extra') or [] if str(w) in ways]
 def pip(x, z, poly):
     ins = False; j = len(poly) - 1
     for i in range(len(poly)):
@@ -170,7 +207,7 @@ for nid, (lon, lat, tags) in nodes.items():
     po.append({'t': t, 'n': tags.get('name'), 'en': tags.get('name:en'), 'c': P(lon, lat)})
 po.sort(key=lambda p: (p['t'], p['c']))
 out = {'site': CFG['name'], 'site_en': CFG.get('name_en'), 'origin': [LON0, LAT0], 'bounds': [x0, z0, x1, z1],
-       'hm': {'n': G + 1, 'v': hm}, 'b': out_b, 'r': rs, 'a': ar, 'poi': po, 'campus': cb,
+       'hm': {'n': G + 1, 'v': hm}, 'sea': (''.join('1' if v else '0' for v in sea_mask.flatten()) if sea_mask is not None else None), 'b': out_b, 'r': rs, 'a': ar, 'poi': po, 'campus': cb,
        'attr': 'Map data © OpenStreetMap contributors (ODbL 1.0). Elevation: Mapzen Terrain Tiles on AWS (SRTM/NASA and others).'}
 def compact(v):
     if isinstance(v, float) and v != 0 and v.is_integer(): return int(v)

@@ -2,12 +2,40 @@
  "note": "공개 자료로 확인한 사실만. 실존 인물 이름 금지. 출처는 docs/CONTENT.md. 각 항목에 en.",
  "facts": [
   {
-   "t": "국립한국해양대학교는 부산 영도구 앞바다의 섬에 캠퍼스가 있다.",
-   "en": "The campus is on a small island off Yeongdo-gu, Busan."
+   "t": "국립한국해양대학교는 1945년 11월 진해에서 진해고등상선학교로 문을 열었다.",
+   "en": "The university opened in November 1945 in Jinhae as Jinhae High Merchant Seamans School."
   },
   {
-   "t": "바다 위 섬 캠퍼스라 방파제 길을 건너 들어간다.",
-   "en": "It is an island campus, reached by a road along the breakwater."
+   "t": "캠퍼스 전체가 부산 영도구 앞바다의 섬, 아치섬 안에 있다.",
+   "en": "The whole campus sits on Achi Island, off Yeongdo-gu in Busan."
+  },
+  {
+   "t": "영도와 아치섬을 잇는 약 640m 방파제 길은 1974년 12월에 완공됐고, 2012년에 '한림제'라는 이름을 얻었다.",
+   "en": "The roughly 640 m breakwater road linking Yeongdo and Achi Island was finished in December 1974 and named Hallimje in 2012."
+  },
+  {
+   "t": "방파제 길에는 학생들이 그린 벽화가 이어진다.",
+   "en": "Murals painted by students run along the breakwater road."
+  },
+  {
+   "t": "실습선 한바다호는 1975년에 처음 지어졌고, 지금의 한바다호는 6,686톤이다.",
+   "en": "The first training ship Hanbada was built in 1975. Today's Hanbada is 6,686 tons."
+  },
+  {
+   "t": "2019년 영도에서 9,196톤 실습선 한나라호의 명명식이 열렸다. 이전 배(3,640톤)의 약 2.5배다.",
+   "en": "In 2019 the 9,196-ton training ship Hannara was named in Yeongdo, about 2.5 times the size of the previous 3,640-ton ship."
+  },
+  {
+   "t": "한나라호는 해양대학 다섯 곳이 함께 진행한 실습선 사업으로 지어졌다. 자매선으로 세계로호, 새해림호, 새동백호, 아라호가 있다.",
+   "en": "Hannara was built in a joint training ship program of five universities. Its sister ships are Segyero, Saehaerim, Saedongbaek and Ara."
+  },
+  {
+   "t": "1992년 종합대학이 되었고, 2023년 11월 국립한국해양대학교로 이름을 바꿨다.",
+   "en": "It became a university in 1992 and was renamed Korea Maritime and Ocean University (National) in November 2023."
+  },
+  {
+   "t": "학교 마스코트는 괭이갈매기다.",
+   "en": "The school mascot is the black-tailed gull."
   }
  ],
  "kind": {

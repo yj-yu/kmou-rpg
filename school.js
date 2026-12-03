@@ -1,5 +1,5 @@
 /* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
-   지금 campus.json 과 start 는 공용 뼈대(경북대 지도)를 임시로 쓴다. 실제 캠퍼스 지도를 맞출 때 start, yaw, quests 를 함께 바꾼다. */
+   지도는 아치섬 캠퍼스(tools/site.json). start 는 한림제 방파제 길이 섬에 닿는 정문 쪽, yaw 는 섬 안쪽(북동)을 본다. */
 window.SCHOOL = {
  "id": "kmou",
  "short": [
@@ -15,10 +15,10 @@ window.SCHOOL = {
   "Achi Island campus"
  ],
  "start": [
-  320,
-  581
+  -168,
+  168
  ],
- "yaw": -2.567,
+ "yaw": 2.08,
  "titles": [
   [
    1,
@@ -27,18 +27,18 @@ window.SCHOOL = {
   ],
   [
    3,
-   "캠퍼스 산책러",
-   "Campus Stroller"
+   "방파제 산책러",
+   "Breakwater Stroller"
   ],
   [
    5,
-   "지도 장인",
-   "Campus Cartographer"
+   "아치섬 지도 장인",
+   "Achi Island Cartographer"
   ],
   [
    8,
-   "연못 벤치 단골",
-   "Pond Bench Regular"
+   "갈매기 친구",
+   "Friend of the Gulls"
   ],
   [
    12,
@@ -52,13 +52,13 @@ window.SCHOOL = {
   ],
   [
    20,
-   "졸업 프로젝트 생존자",
-   "Capstone Survivor"
+   "실습선 승선 완료",
+   "Training Ship Veteran"
   ],
   [
    25,
-   "캠퍼스 안내자",
-   "Campus Guide"
+   "아치섬 항해사",
+   "Achi Island Navigator"
   ],
   [
    30,
@@ -78,9 +78,39 @@ window.SCHOOL = {
    "xp": 50
   },
   {
+   "id": "sea",
+   "t": [
+    "해사대학관과 해사대학신관 둘러보기",
+    "Tour the two maritime college buildings"
+   ],
+   "rx": "해사대학",
+   "goal": 2,
+   "xp": 80
+  },
+  {
+   "id": "eng",
+   "t": [
+    "공대1호관, 공대2호관, 기술대학관 들르기",
+    "Drop by Engineering Bldg 1, 2 and the Technology Building"
+   ],
+   "rx": "공대|기술대학관",
+   "goal": 3,
+   "xp": 100
+  },
+  {
+   "id": "hq",
+   "t": [
+    "대학본부와 국제대학관 찾기",
+    "Find the Administration Building and International College"
+   ],
+   "rx": "대학본부|국제대학관",
+   "goal": 2,
+   "xp": 60
+  },
+  {
    "id": "lab",
    "t": [
-    "연구동 세 곳 둘러보기",
+    "연구 시설 세 곳 둘러보기",
     "Visit three research buildings"
    ],
    "kind": "lab",
@@ -90,35 +120,45 @@ window.SCHOOL = {
   {
    "id": "food",
    "t": [
-    "식당과 카페 두 곳 찾기",
-    "Find two places to eat"
+    "다솜회관에서 밥 먹을 곳 찾기",
+    "Find a place to eat at Dasom Hall"
    ],
    "kind": "food",
-   "goal": 2,
-   "xp": 60
+   "goal": 1,
+   "xp": 50
   },
   {
    "id": "club",
    "t": [
-    "학생회관이나 체육관 들르기",
-    "Drop by the student center or gym"
+    "학생회관, 체육관, 대강당 중 두 곳 들르기",
+    "Visit two of the Student Center, gym and auditorium"
    ],
    "kind": "club",
-   "goal": 1,
-   "xp": 50
+   "goal": 2,
+   "xp": 60
   },
   {
    "id": "dorm",
    "t": [
     "생활관 세 곳 둘러보기",
-    "Tour three dorms"
+    "Tour three dorms on the island"
    ],
    "kind": "dorm",
    "goal": 3,
    "xp": 80
+  },
+  {
+   "id": "west",
+   "t": [
+    "방파제 건너 혁신지구캠퍼스(승선생활관, 혜초관) 가 보기",
+    "Cross the breakwater to the Innovation Campus (Cadet Dorm, Hyecho Hall)"
+   ],
+   "rx": "승선생활관|혜초관|산학협력관",
+   "goal": 2,
+   "xp": 90
   }
  ],
- "testBuilding": "본관"
+ "testBuilding": "대학본부"
 };
 document.documentElement.style.setProperty("--c1", "#003876");
 document.documentElement.style.setProperty("--c2", "#00a0c6");
