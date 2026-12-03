@@ -14,3 +14,10 @@
 | 1947년 인천에서 군산, 1953년 부산 거제동, 1955년 UNKRA 지원 동삼동 새 건물, 1974년 6월 현 위치, 실습선 해양호와 아치호 | 한국어 위키백과 「국립한국해양대학교」 https://ko.wikipedia.org/wiki/국립한국해양대학교 |
 | 영도의 옛 이름 절영도와 유래 | 한국민족문화대백과사전 「영도」 https://encykorea.aks.ac.kr/Article/E0037296 |
 | 국립해양박물관 2012년 7월 9일 개관, 동삼동 | 영어 위키백과 https://en.wikipedia.org/wiki/National_Maritime_Museum_of_Korea |
+
+## 학교 상식 더한 출처 (2026-12-03, 두 번째)
+
+| 내용 | 출처 |
+| --- | --- |
+| 1919년 진해 해원양성소, 1956년 문교부 소속 한국해양대학, 실습선 번갈아 해외 원양 실습 | 한국민족문화대백과사전 「한국해양대학교」 https://encykorea.aks.ac.kr/Article/E0061471 |
+| 단과대학 5개 | 한국어 위키백과 「국립한국해양대학교」 https://ko.wikipedia.org/wiki/국립한국해양대학교 |
