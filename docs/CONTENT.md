@@ -22,3 +22,8 @@
 | 1919년 진해 해원양성소, 1956년 문교부 소속 한국해양대학, 실습선 번갈아 해외 원양 실습 | 한국민족문화대백과사전 「한국해양대학교」 https://encykorea.aks.ac.kr/Article/E0061471 |
 | 단과대학 5개 | 한국어 위키백과 「국립한국해양대학교」 https://ko.wikipedia.org/wiki/국립한국해양대학교 |
 | 2026년 아치 海스티벌(10월 28~29일, 주민과 함께), 게임 속 이달의 행사 | https://www.gukjenews.com/news/articleView.html?idxno=3734004 |
+
+## 이야기 길(tales.json)
+- 이야기 길과 명물 찾기(campus-tales.js)는 위 facts.json 출처(한림제 방파제 길, 조도 패총과 빗살무늬토기, 학교의 여러 번 이사, 1919 해원양성소, UNKRA, 한바다호, 한나라호, 원양 실습, 절영도 유래, 괭이갈매기)와 lore.json 소재를 다시 엮었다.
+- 마스코트 해양이(물방울, 전국 공모 108작, 대국민 투표): 대학저널 https://dhnews.co.kr/news/view/1065589687285741
+- 아치 海스티벌(주민과 함께하는 열린 축제, 부스 22개, 옛날 오락기, 주민 노래자랑): 헤럴드경제 https://biz.heraldcorp.com/article/10922481

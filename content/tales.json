@@ -1,0 +1,138 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "voyage",
+   "icon": "🧭",
+   "n": "이사 끝에 닿은 섬",
+   "intro": "1945년 진해에서 문을 연 학교는 인천, 군산, 부산 거제동, 동삼동을 거쳐 1974년 이 섬에 닻을 내렸다. 그런데 섬에는 학교보다 훨씬 먼저 온 사람들의 흔적이 있었다.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {"spot": "breakwater"},
+     "n": "한림제 방파제 길",
+     "t": "영도와 아치섬을 잇는 약 640미터 방파제 길. 1974년 12월에 놓였고 2012년에야 한림제라는 이름을 얻었다. 길을 따라 학생들이 그린 벽화가 이어진다.",
+     "en": {"n": "Hallimje Breakwater Road", "t": "A breakwater road of about 640 meters linking Yeongdo and Achi Island. It was finished in December 1974 and only named Hallimje in 2012. Murals painted by students run along it."}
+    },
+    {
+     "at": {"spot": "gate"},
+     "n": "정문",
+     "t": "방파제가 섬에 닿는 곳. 진해, 인천, 군산, 거제동, 동삼동. 학교가 이삿짐을 몇 번이나 쌌는지 세다 보면 정문에 도착한다.",
+     "en": {"n": "Main Gate", "t": "Where the breakwater meets the island. Jinhae, Incheon, Gunsan, Geoje-dong, Dongsam-dong. By the time you count how many times the school packed up, you've reached the gate."}
+    },
+    {
+     "at": {"near": "^대학본부$"},
+     "n": "대학본부",
+     "t": "1973년 섬이 학교 터로 정해지자 국립박물관이 서둘러 발굴에 나섰다. 바로 이 건물 자리에서 2천 년쯤 된 조개더미와 빗살무늬토기 흔적이 나왔다. 발밑이 유적이다.",
+     "en": {"n": "Administration Building", "t": "When the island was chosen as the campus site in 1973, the National Museum rushed to dig. Right where this building stands they found a shell mound about two thousand years old and traces of comb pattern pottery. You're standing on history."}
+    },
+    {
+     "at": {"near": "^개교50주년 기념회관$"},
+     "n": "개교50주년 기념회관",
+     "t": "학교의 뿌리는 1919년 진해의 해원양성소까지 거슬러 올라간다. 1955년에는 국제연합 한국재건단의 도움으로 동삼동에 새 건물을 짓기도 했다.",
+     "en": {"n": "50th Anniversary Memorial Hall", "t": "The school's roots go back to a seafarers' training school founded in Jinhae in 1919. In 1955 it even built a new home in Dongsam-dong with help from the UN Korean Reconstruction Agency."}
+    }
+   ],
+   "quiz": {
+    "q": "대학본부 자리에서 발굴된 것은?",
+    "o": ["옛 등대 터", "2천 년쯤 된 조개더미", "가라앉은 배"],
+    "a": 1,
+    "en": {"q": "What was excavated where the Administration Building now stands?", "o": ["An old lighthouse base", "A shell mound about two thousand years old", "A sunken ship"]}
+   },
+   "en": {"n": "The Island at the End of the Move", "intro": "Opened in Jinhae in 1945, the school passed through Incheon, Gunsan, Geoje-dong in Busan and Dongsam-dong before dropping anchor on this island in 1974. But people had come to the island long before the school."}
+  },
+  {
+   "id": "trainingship",
+   "icon": "🚢",
+   "n": "실습선 부두로 가는 길",
+   "intro": "해양대생에게 배는 교실이다. 제복 입은 친구들이 지나는 건물을 거쳐, 9천 톤 넘는 실습선이 기다리는 부두까지 걸어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {"near": "^해사대학관$"},
+     "n": "해사대학관",
+     "t": "이 근처는 제복 입은 학생이 많아 분위기가 다르다. 항해와 기관을 배우는 사람들의 하루가 여기서 시작된다.",
+     "en": {"n": "Maritime Sciences Hall", "t": "Lots of students in uniform around here, so the mood is different. Days spent learning navigation and marine engineering begin here."}
+    },
+    {
+     "at": {"near": "승선생활관$"},
+     "n": "승선생활관",
+     "t": "승선생활관의 아침은 일찍 온다. 배 위의 생활을 땅에서 먼저 연습하는 셈이다.",
+     "en": {"n": "Cadet Dormitory", "t": "Mornings come early at the cadet dormitory. It's like rehearsing life at sea while still on land."}
+    },
+    {
+     "at": {"spot": "pier"},
+     "n": "실습선 부두",
+     "t": "2019년 영도에서 9,196톤 실습선 한나라호의 이름을 붙이는 행사가 열렸다. 이전 배보다 두 배 반쯤 크다. 가까이서 보면 배라기보다 건물이다.",
+     "en": {"n": "Training Ship Pier", "t": "In 2019 a naming ceremony was held in Yeongdo for the 9,196 ton training ship Hannara, about two and a half times the size of the previous ship. Up close it looks more like a building than a boat."}
+    },
+    {
+     "at": {"c": [102.5, 338.6]},
+     "n": "한바다호",
+     "t": "첫 한바다호는 1975년에 지어졌고 지금 한바다호는 6,686톤이다. 실습선들은 해마다 번갈아 먼 바다로 실습 항해를 떠난다.",
+     "en": {"n": "Hanbada", "t": "The first Hanbada was built in 1975, and today's Hanbada is 6,686 tons. Each year the training ships take turns sailing out on long ocean voyages."}
+    }
+   ],
+   "quiz": {
+    "q": "실습선 한나라호는 몇 톤일까요?",
+    "o": ["3,640톤", "6,686톤", "9,196톤"],
+    "a": 2,
+    "en": {"q": "How many tons is the training ship Hannara?", "o": ["3,640 tons", "6,686 tons", "9,196 tons"]}
+   },
+   "en": {"n": "Down to the Training Ship Pier", "intro": "For KMOU students, a ship is a classroom. Walk past the buildings where uniformed cadets pass, all the way to the pier where a training ship over nine thousand tons waits."}
+  },
+  {
+   "id": "islandloop",
+   "icon": "🌊",
+   "n": "아치섬 한 바퀴",
+   "intro": "캠퍼스가 통째로 섬 하나다. 축제가 열리는 잔디밭에서 바다를 낀 운동장, 작은 해변, 부산항이 내려다보이는 언덕까지 섬을 한 바퀴 돌아보자.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {"spot": "lawn", "area": "잔디광장$"},
+     "n": "잔디광장",
+     "t": "가을 축제 아치 海스티벌은 섬 밖 주민들도 함께 즐기는 열린 축제다. 부스 사이로 옛날 오락기와 주민 노래자랑이 섞인다.",
+     "en": {"n": "The Lawn", "t": "The fall Archi Haestival is an open festival that neighbors from off the island join too. Retro arcade games and a local singing contest mix in among the booths."}
+    },
+    {
+     "at": {"spot": "field", "area": "^운동장$"},
+     "n": "운동장",
+     "t": "바다를 끼고 있는 운동장. 공이 담장을 넘어가면 정말 바다까지 갈 수도 있으니 힘 조절이 필요하다.",
+     "en": {"n": "Sports Field", "t": "A field right by the sea. Kick the ball over the fence and it might actually reach the ocean, so watch your power."}
+    },
+    {
+     "at": {"area": "^아치해변$", "spot": "beach"},
+     "n": "아치해변",
+     "t": "섬 동쪽 작은 바닷가. 파도 소리를 들으며 멍하니 있는 게 공강 시간의 정석이다. 머리 위로 괭이갈매기가 자주 지나간다.",
+     "en": {"n": "Achi Beach", "t": "A little beach on the island's east side. Zoning out to the sound of waves is the classic way to spend a free period. Black-tailed gulls often pass overhead."}
+    },
+    {
+     "at": {"spot": "peak"},
+     "n": "아치섬 꼭대기",
+     "t": "부산항과 오가는 배가 한눈에 보인다. 건너편 영도의 옛 이름은 절영도인데, 여기서 기른 말이 너무 빨라 그림자도 못 따라왔다는 데서 왔다고 한다.",
+     "en": {"n": "Achi Island Summit", "t": "Busan Port and its passing ships spread out below. Yeongdo across the water was once called Jeoryeongdo, said to come from horses raised there so fast that even their shadows couldn't keep up."}
+    }
+   ],
+   "quiz": {
+    "q": "영도의 옛 이름 절영도는 무엇에서 왔다고 할까요?",
+    "o": ["그림자도 못 따라올 만큼 빠른 말", "섬을 덮은 흰 안개", "끊어진 다리"],
+    "a": 0,
+    "en": {"q": "Where is Yeongdo's old name Jeoryeongdo said to come from?", "o": ["Horses so fast their shadows couldn't keep up", "White fog covering the island", "A broken bridge"]}
+   },
+   "en": {"n": "Around Achi Island", "intro": "The whole campus is one island. Loop around it, from the festival lawn to the seaside field, a small beach, and the hill overlooking Busan Port."}
+  }
+ ],
+ "finds": [
+  {"id": "waterdrop", "icon": "💧", "n": "해양이 물방울", "d": "2023년 전국 공모에 들어온 108개 작품 가운데 뽑힌 마스코트 해양이. 바다 물방울을 닮았다.", "at": {"spot": "lawn"}, "en": {"n": "Haeyangi droplet", "d": "Haeyangi, the mascot picked from 108 entries in a 2023 national contest, shaped like a drop of seawater."}},
+  {"id": "gullfeather", "icon": "🪶", "n": "괭이갈매기 깃털", "d": "학교 상징 새 괭이갈매기가 떨어뜨린 깃털. 진짜 갈매기는 캠퍼스 어디에나 있다.", "at": {"area": "^아치해변$", "spot": "beach"}, "en": {"n": "Black-tailed gull feather", "d": "Dropped by the school's symbol bird. Real gulls are everywhere on campus."}},
+  {"id": "shellmound", "icon": "🐚", "n": "조도 패총 조개껍데기", "d": "대학본부 자리 조개더미를 떠올리게 하는 조개껍데기. 진짜 유물은 박물관에 있다.", "at": {"near": "^대학본부$"}, "en": {"n": "Jodo shell mound shell", "d": "A shell that recalls the ancient shell mound under the Administration Building. The real finds are in a museum."}},
+  {"id": "combpottery", "icon": "🏺", "n": "빗살무늬 토기 조각 모형", "d": "섬에서 나온 신석기 토기 흔적을 본뜬 모형 조각.", "at": {"near": "^도서관$"}, "en": {"n": "Comb pattern pottery replica", "d": "A replica shard modeled on Neolithic pottery traces found on the island."}},
+  {"id": "muralbrush", "icon": "🖌️", "n": "방파제 벽화 붓", "d": "한림제 방파제 길 벽화를 그리다 남은 붓. 물감이 아직 덜 말랐다.", "at": {"spot": "breakwater"}, "en": {"n": "Breakwater mural brush", "d": "A brush left over from painting the Hallimje breakwater murals. The paint isn't quite dry."}},
+  {"id": "lifering", "icon": "🛟", "n": "한나라호 구명환", "d": "9천 톤 넘는 실습선의 이름이 적힌 구명환. 걸어 두기만 해도 든든하다.", "at": {"spot": "pier"}, "en": {"n": "Hannara life ring", "d": "A life ring printed with the name of the training ship of over nine thousand tons. Reassuring just to hang up."}},
+  {"id": "compass", "icon": "🧭", "n": "항해 나침반", "d": "해사대학 실습실에서 흘러나온 작은 나침반. 길 잃을 일은 없겠다.", "at": {"near": "^해사대학관$"}, "en": {"n": "Navigation compass", "d": "A small compass that wandered out of a maritime sciences lab. No getting lost now."}},
+  {"id": "capbadge", "icon": "🎖️", "n": "제복 모자 휘장", "d": "승선생활관 앞에서 주운 모자 휘장. 주인은 아침 점호에 늦지 않았기를.", "at": {"near": "승선생활관$"}, "en": {"n": "Uniform cap badge", "d": "Found outside the cadet dormitory. Hope the owner made it to morning roll call."}},
+  {"id": "arcadecoin", "icon": "🪙", "n": "축제 오락기 동전", "d": "아치 海스티벌 옛날 오락기 부스에서 쓰고 남은 동전.", "at": {"near": "^학생회관$"}, "en": {"n": "Festival arcade token", "d": "A leftover token from the retro arcade booth at the Archi Haestival."}},
+  {"id": "horseshoe", "icon": "🐎", "n": "절영마 말굽", "d": "그림자도 못 따라왔다는 영도 말의 전설을 담은 기념 말굽.", "at": {"spot": "peak"}, "en": {"n": "Jeoryeong horseshoe", "d": "A souvenir horseshoe for the legend of Yeongdo horses too fast for their own shadows."}},
+  {"id": "voyagecard", "icon": "✉️", "n": "원양 실습 엽서", "d": "먼 바다 실습 항해를 떠난 선배가 부친 엽서. 소인은 낯선 항구 이름이다.", "at": {"c": [102.5, 338.6]}, "en": {"n": "Ocean voyage postcard", "d": "A postcard from an upperclassman on a long ocean training voyage. The postmark names a faraway port."}}
+ ]
+}
