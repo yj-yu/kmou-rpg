@@ -56,6 +56,22 @@
   {
    "t": "배가 지나가는 걸 보면 저도 모르게 몇 톤일지 세고 있어요.",
    "en": "When a ship passes, I catch myself guessing its tonnage."
+  },
+  {
+   "t": "태종대 자갈마당까지 버스 몇 정거장이에요. 등대 보고 오면 머리가 맑아져요.",
+   "en": "Taejongdae is a few bus stops away. A look at the lighthouse clears my head."
+  },
+  {
+   "t": "영도다리 들어 올리는 날 보러 갔다가 사람에 밀려서 다리만 봤어요. 그래도 봤어요.",
+   "en": "I went to see the Yeongdo Bridge lift and the crowd pushed me so far back I only saw the bridge. Still counts."
+  },
+  {
+   "t": "태풍 오는 날엔 방파제 길이 통제될 수도 있어요. 그날은 섬이 진짜 섬이 돼요.",
+   "en": "On typhoon days the breakwater road may close. That's when the island really becomes an island."
+  },
+  {
+   "t": "제복 처음 입은 날 사진은 다들 부모님 휴대폰 배경화면이 돼요.",
+   "en": "Everyone's first-day-in-uniform photo ends up as a parent's phone wallpaper."
   }
  ],
  "near": [
@@ -93,6 +109,61 @@
    "rx": "대강당",
    "t": "대강당에 행사 있는 날엔 섬 전체가 들썩이는 것 같아요.",
    "en": "When there's an event in the Auditorium, the whole island seems to buzz."
+  },
+  {
+   "rx": "해양안전훈련관|해상안전훈련장",
+   "t": "구명뗏목 타는 훈련 받은 날은 수영장 물도 바다처럼 무서워 보여요.",
+   "en": "On life raft training day, even the pool water looks as scary as the open sea."
+  },
+  {
+   "rx": "종합소화훈련장",
+   "t": "소화 훈련 끝나면 옷에서 연기 냄새가 하루 종일 나요. 그래도 배운 건 오래 가요.",
+   "en": "After firefighting drills my clothes smell of smoke all day. But the lessons last."
+  },
+  {
+   "rx": "동삼동패총전시관",
+   "t": "패총전시관에서 조개껍데기 더미를 보면 그 시절 저녁 메뉴가 궁금해져요.",
+   "en": "Seeing the shell mound at the exhibit hall makes me wonder what dinner was back then."
+  },
+  {
+   "rx": "^아치해변$",
+   "t": "아치해변에 앉아 있으면 파도 소리 말고는 아무것도 안 들려요.",
+   "en": "Sit at Achi Beach and all you hear is the waves."
+  },
+  {
+   "rx": "잔디광장",
+   "t": "잔디광장에 돗자리 펴면 바다랑 하늘만 보여요. 공강 명당이에요.",
+   "en": "Spread a mat on the lawn and all you see is sea and sky. Best spot for a free period."
+  },
+  {
+   "rx": "^국립해양박물관$",
+   "t": "해양박물관 대형 수조 앞에선 시간 가는 줄 몰라요. 과제는 핑계예요.",
+   "en": "I lose track of time at the big tank in the maritime museum. The assignment is just an excuse."
+  },
+  {
+   "rx": "^한국해양과학기술원$",
+   "t": "바로 옆이 해양 연구기관이라 세미나 들으러 걸어서 가기도 해요.",
+   "en": "There's an ocean research institute right next door, so sometimes we just walk over for a seminar."
+  },
+  {
+   "rx": "해양위성센터|북극해연구센터",
+   "t": "북극 바다를 여기서 연구한다니, 이 작은 섬에서 지구 끝까지 이어진 기분이에요.",
+   "en": "Studying the Arctic Ocean from here makes this little island feel connected to the ends of the earth."
+  },
+  {
+   "rx": "^학군단$",
+   "t": "학군단 앞은 아침마다 구령 소리로 하루가 시작돼요.",
+   "en": "Every morning at the ROTC building starts with drill commands."
+  },
+  {
+   "rx": "^공대[0-9]호관$|기술대학관",
+   "t": "공대 실험실 창으로 배가 지나가는 게 보여요. 엔진 공부하다가 진짜 엔진 소리를 들어요.",
+   "en": "From the engineering lab window you can watch ships go by. Studying engines while hearing real ones."
+  },
+  {
+   "rx": "개교50주년 기념회관",
+   "t": "기념회관 앞에 서면 진해에서 시작한 학교가 여기까지 온 길이 떠올라요.",
+   "en": "Standing at the anniversary hall, I think of the long road from Jinhae to here."
   }
  ],
  "seasons": [
