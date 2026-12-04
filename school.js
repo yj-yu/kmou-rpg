@@ -208,3 +208,5 @@ window.SCHOOL.menu = [["돼지국밥", "Pork and rice soup", "🍲", 1.14, 190],
 
 /* 화면(공용 갈래 줄 campus-dock.js): 학교 대표 기능을 아래 줄에 바로 꺼내 둔다 */
 window.SCHOOL.ui = Object.assign({ pin: ["fishing"] }, window.SCHOOL.ui || {});
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 나무위키 캠퍼스 문서에 혜초관은 2인실 기숙사, 도서관은 개교 80주년 증축관이 2025년 개관이라고 나옴. 외벽 재료를 적은 공개 자료는 찾지 못해 섞기는 70년대 섬 캠퍼스의 밝은 콘크리트 위주로 둠
+window.SCHOOL.facades = { mix: { ribbon: .5, stone: .2, brick: .15, glass: .15 }, names: [["혜초관", "dorm"], ["도서관 신관", "glass"]] };
