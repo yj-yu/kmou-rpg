@@ -134,5 +134,138 @@
   {"id": "arcadecoin", "icon": "🪙", "n": "축제 오락기 동전", "d": "아치 海스티벌 옛날 오락기 부스에서 쓰고 남은 동전.", "at": {"near": "^학생회관$"}, "en": {"n": "Festival arcade token", "d": "A leftover token from the retro arcade booth at the Archi Haestival."}},
   {"id": "horseshoe", "icon": "🐎", "n": "절영마 말굽", "d": "그림자도 못 따라왔다는 영도 말의 전설을 담은 기념 말굽.", "at": {"spot": "peak"}, "en": {"n": "Jeoryeong horseshoe", "d": "A souvenir horseshoe for the legend of Yeongdo horses too fast for their own shadows."}},
   {"id": "voyagecard", "icon": "✉️", "n": "원양 실습 엽서", "d": "먼 바다 실습 항해를 떠난 선배가 부친 엽서. 소인은 낯선 항구 이름이다.", "at": {"c": [102.5, 338.6]}, "en": {"n": "Ocean voyage postcard", "d": "A postcard from an upperclassman on a long ocean training voyage. The postmark names a faraway port."}}
+ ],
+ "folks": [
+  {
+   "id": "muralist",
+   "icon": "🎨",
+   "n": "방파제 벽화 그리는 학생",
+   "role": "한림제 벽화 한 칸을 맡은 동아리 회원",
+   "at": {
+    "spot": "breakwater"
+   },
+   "trail": "voyage",
+   "find": "muralbrush",
+   "lines": [
+    "한림제 방파제 벽화, 우리 동아리도 한 칸 맡았어요.",
+    "영도에서 섬까지 640미터쯤인데 그림 보면서 걸으면 금방이에요.",
+    "길은 1974년에 놓였는데 이름은 2012년에야 붙었대요. 늦게 받은 이름이라 더 정이 가요.",
+    "붓 하나 두고 왔는데, 물감 덜 마른 거 보이면 그거예요."
+   ],
+   "en": {
+    "n": "Breakwater muralist",
+    "role": "A club member who painted one panel of the Hallimje mural",
+    "lines": [
+     "Our club painted one panel of the Hallimje breakwater mural.",
+     "It's about 640 meters from Yeongdo to the island, but with paintings to look at it goes fast.",
+     "The road was built in 1974 but only got its name in 2012. A late name makes it more lovable.",
+     "I left a brush behind. If you see one with paint still wet, that's mine."
+    ]
+   }
+  },
+  {
+   "id": "cadet",
+   "icon": "⚓",
+   "n": "승선생활관 제복 선배",
+   "role": "점호를 막 마친 해사대학 3학년",
+   "at": {
+    "near": "승선생활관$"
+   },
+   "trail": "trainingship",
+   "find": "capbadge",
+   "lines": [
+    "점호 끝났다. 승선생활관 아침은 진짜 일찍 와.",
+    "배 위 생활을 땅에서 먼저 연습하는 거라고 생각하면 덜 졸려.",
+    "실습선 부두까지 걸어 봐. 한나라호는 가까이서 보면 배가 아니라 건물이야.",
+    "아, 모자 휘장 흘린 후배가 있대. 보이면 좀 챙겨 줘."
+   ],
+   "en": {
+    "n": "Uniformed cadet senior",
+    "role": "A maritime college junior just back from roll call",
+    "lines": [
+     "Roll call's done. Morning comes really early at the cadet dorm.",
+     "If you think of it as practicing ship life on land first, you feel less sleepy.",
+     "Walk down to the training ship pier. Up close, Hannara looks less like a ship and more like a building.",
+     "Oh, a junior lost a cap badge. If you see it, hang on to it."
+    ]
+   }
+  },
+  {
+   "id": "festneighbor",
+   "icon": "🎤",
+   "n": "노래자랑 나가 본 영도 주민",
+   "role": "가을 축제마다 섬에 건너오는 동네 주민",
+   "at": {
+    "spot": "lawn",
+    "area": "잔디광장$"
+   },
+   "find": "waterdrop",
+   "lines": [
+    "영도 살아요. 가을 아치 海스티벌 때는 이 잔디밭에 꼭 와요.",
+    "섬 밖 사람도 다 같이 노는 축제라, 작년엔 주민 노래자랑에도 나가 봤지요.",
+    "물방울 닮은 해양이 봤어요? 전국 공모 108개 작품 가운데 뽑힌 마스코트래요."
+   ],
+   "en": {
+    "n": "Yeongdo neighbor who sang on stage",
+    "role": "A local who crosses to the island for every fall festival",
+    "lines": [
+     "I live in Yeongdo. I never miss this lawn during the fall Archi Seastival.",
+     "Folks from off the island join in too. Last year I even entered the neighbors' singing contest.",
+     "Have you seen Haeyangi, the one shaped like a water drop? It was picked from 108 entries nationwide."
+    ]
+   }
+  },
+  {
+   "id": "beachidler",
+   "icon": "🐦",
+   "n": "아치해변 공강 학생",
+   "role": "공강마다 파도 소리 들으러 오는 2학년",
+   "at": {
+    "area": "^아치해변$",
+    "spot": "beach"
+   },
+   "trail": "islandloop",
+   "find": "gullfeather",
+   "lines": [
+    "공강이면 여기 와서 파도 소리 들어. 그게 여기 정석이야.",
+    "괭이갈매기가 머리 위로 지나가는데, 학교 상징 새라 그런지 엄청 당당해.",
+    "섬 꼭대기까지 한 바퀴 돌아 봐. 부산항이랑 오가는 배가 한눈에 보여.",
+    "아까 깃털 하나 떨어지는 거 봤어. 너 가져."
+   ],
+   "en": {
+    "n": "Arch Beach break-time regular",
+    "role": "A sophomore who comes to hear the waves between classes",
+    "lines": [
+     "Between classes I come here to listen to the waves. That's the standard move.",
+     "Black-tailed gulls fly right overhead. Being the school bird, they act like they own the place.",
+     "Walk a loop up to the island's peak. You can see Busan Port and all the ships at once.",
+     "I saw a feather drop a minute ago. It's yours."
+    ]
+   }
+  },
+  {
+   "id": "digvolunteer",
+   "icon": "🐚",
+   "n": "조개더미 이야기 해설 봉사자",
+   "role": "신입생에게 섬의 옛이야기를 들려주는 학생",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "find": "shellmound",
+   "lines": [
+    "이 건물 자리에서 2천 년쯤 된 조개더미가 나왔대요. 1973년에 국립박물관이 급히 발굴했고요.",
+    "빗살무늬토기 흔적도 나왔어요. 우리는 유적 위에서 수업 듣는 셈이에요.",
+    "학교는 진해, 인천, 군산, 거제동, 동삼동을 거쳐 1974년에야 이 섬에 왔어요. 그런데 사람은 훨씬 먼저 와 있었던 거죠."
+   ],
+   "en": {
+    "n": "Shell mound volunteer guide",
+    "role": "A student who tells freshmen the island's oldest stories",
+    "lines": [
+     "A shell mound about 2,000 years old was found right where this building stands. The National Museum rushed to dig in 1973.",
+     "Traces of comb-pattern pottery turned up too. We're basically taking classes on top of an archaeological site.",
+     "The school passed through Jinhae, Incheon, Gunsan, Geoje-dong and Dongsam-dong before reaching this island in 1974. People got here long before us."
+    ]
+   }
+  }
  ]
 }
