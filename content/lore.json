@@ -139,8 +139,8 @@
    "hintEn": "Go see what's on at the Auditorium",
    "rx": "대강당",
    "xp": 60,
-   "say": "축제 주간이라 섬 전체에 노랫소리가 울려요.",
-   "sayEn": "Festival week, and singing echoes across the whole island."
+   "say": "축제 주간이라 섬 전체에 노랫소리가 울려요. 영도 주민 노래자랑 차례엔 박수가 제일 커요.",
+   "sayEn": "It's festival week and singing echoes across the island. The Yeongdo residents' song contest gets the loudest applause."
   },
   {
    "id": "final",
@@ -221,5 +221,70 @@
    "say": "겨울 방파제 길은 바람이 세서 모자를 꼭 잡고 걸어요.",
    "sayEn": "The breakwater road is so windy in winter you hold on to your hat."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "오늘은 한림제 방파제 길에서 바람이 등 뒤에서 분다.",
+    "en": "Today the wind on the Hallimje breakwater road blows at your back."
+   },
+   {
+    "t": "괭이갈매기가 머리 위를 지나가도 오늘은 무사하다.",
+    "en": "Even if a black-tailed gull flies right over you, you stay clean today."
+   },
+   {
+    "t": "아치해변 파도 소리에 공강 한 시간이 금방 지나간다.",
+    "en": "An hour off between classes flies by to the sound of waves at Achi Beach."
+   },
+   {
+    "t": "섬 꼭대기에서 부산항에 드는 배를 세 척 넘게 센다.",
+    "en": "From the island top you count more than three ships coming into Busan Port."
+   },
+   {
+    "t": "먼 바다 실습 나간 친구에게서 반가운 사진이 온다.",
+    "en": "A friend out on a training voyage sends you a welcome photo."
+   },
+   {
+    "t": "승선생활관 점호에 1분 먼저 도착한다.",
+    "en": "You arrive at the cadet hall roll call one minute early."
+   }
+  ],
+  "items": [
+   {
+    "i": "💧",
+    "n": "해양이 인형",
+    "en": {
+     "n": "Haeyang water-drop plush"
+    }
+   },
+   {
+    "i": "🪶",
+    "n": "괭이갈매기 깃털",
+    "en": {
+     "n": "Black-tailed gull feather"
+    }
+   },
+   {
+    "i": "🧭",
+    "n": "항해 나침반",
+    "en": {
+     "n": "Navigation compass"
+    }
+   },
+   {
+    "i": "🚢",
+    "n": "한나라호 엽서",
+    "en": {
+     "n": "Hannara training ship postcard"
+    }
+   },
+   {
+    "i": "🐚",
+    "n": "영도 조개껍데기",
+    "en": {
+     "n": "Seashell from Yeongdo"
+    }
+   }
+  ]
+ }
 }

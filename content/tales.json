@@ -123,17 +123,17 @@
   }
  ],
  "finds": [
-  {"id": "waterdrop", "icon": "💧", "n": "해양이 물방울", "d": "2023년 전국 공모에 들어온 108개 작품 가운데 뽑힌 마스코트 해양이. 바다 물방울을 닮았다.", "at": {"spot": "lawn"}, "en": {"n": "Haeyangi droplet", "d": "Haeyangi, the mascot picked from 108 entries in a 2023 national contest, shaped like a drop of seawater."}},
-  {"id": "gullfeather", "icon": "🪶", "n": "괭이갈매기 깃털", "d": "학교 상징 새 괭이갈매기가 떨어뜨린 깃털. 진짜 갈매기는 캠퍼스 어디에나 있다.", "at": {"area": "^아치해변$", "spot": "beach"}, "en": {"n": "Black-tailed gull feather", "d": "Dropped by the school's symbol bird. Real gulls are everywhere on campus."}},
-  {"id": "shellmound", "icon": "🐚", "n": "조도 패총 조개껍데기", "d": "대학본부 자리 조개더미를 떠올리게 하는 조개껍데기. 진짜 유물은 박물관에 있다.", "at": {"near": "^대학본부$"}, "en": {"n": "Jodo shell mound shell", "d": "A shell that recalls the ancient shell mound under the Administration Building. The real finds are in a museum."}},
-  {"id": "combpottery", "icon": "🏺", "n": "빗살무늬 토기 조각 모형", "d": "섬에서 나온 신석기 토기 흔적을 본뜬 모형 조각.", "at": {"near": "^도서관$"}, "en": {"n": "Comb pattern pottery replica", "d": "A replica shard modeled on Neolithic pottery traces found on the island."}},
-  {"id": "muralbrush", "icon": "🖌️", "n": "방파제 벽화 붓", "d": "한림제 방파제 길 벽화를 그리다 남은 붓. 물감이 아직 덜 말랐다.", "at": {"spot": "breakwater"}, "en": {"n": "Breakwater mural brush", "d": "A brush left over from painting the Hallimje breakwater murals. The paint isn't quite dry."}},
-  {"id": "lifering", "icon": "🛟", "n": "한나라호 구명환", "d": "9천 톤 넘는 실습선의 이름이 적힌 구명환. 걸어 두기만 해도 든든하다.", "at": {"spot": "pier"}, "en": {"n": "Hannara life ring", "d": "A life ring printed with the name of the training ship of over nine thousand tons. Reassuring just to hang up."}},
-  {"id": "compass", "icon": "🧭", "n": "항해 나침반", "d": "해사대학 실습실에서 흘러나온 작은 나침반. 길 잃을 일은 없겠다.", "at": {"near": "^해사대학관$"}, "en": {"n": "Navigation compass", "d": "A small compass that wandered out of a maritime sciences lab. No getting lost now."}},
-  {"id": "capbadge", "icon": "🎖️", "n": "제복 모자 휘장", "d": "승선생활관 앞에서 주운 모자 휘장. 주인은 아침 점호에 늦지 않았기를.", "at": {"near": "승선생활관$"}, "en": {"n": "Uniform cap badge", "d": "Found outside the cadet dormitory. Hope the owner made it to morning roll call."}},
-  {"id": "arcadecoin", "icon": "🪙", "n": "축제 오락기 동전", "d": "아치 海스티벌 옛날 오락기 부스에서 쓰고 남은 동전.", "at": {"near": "^학생회관$"}, "en": {"n": "Festival arcade token", "d": "A leftover token from the retro arcade booth at the Archi Haestival."}},
-  {"id": "horseshoe", "icon": "🐎", "n": "절영마 말굽", "d": "그림자도 못 따라왔다는 영도 말의 전설을 담은 기념 말굽.", "at": {"spot": "peak"}, "en": {"n": "Jeoryeong horseshoe", "d": "A souvenir horseshoe for the legend of Yeongdo horses too fast for their own shadows."}},
-  {"id": "voyagecard", "icon": "✉️", "n": "원양 실습 엽서", "d": "먼 바다 실습 항해를 떠난 선배가 부친 엽서. 소인은 낯선 항구 이름이다.", "at": {"c": [102.5, 338.6]}, "en": {"n": "Ocean voyage postcard", "d": "A postcard from an upperclassman on a long ocean training voyage. The postmark names a faraway port."}}
+  {"id": "waterdrop", "icon": "💧", "n": "해양이 물방울", "d": "2023년 전국 공모에 들어온 108개 작품 가운데 뽑힌 마스코트 해양이. 바다 물방울을 닮았다.", "at": {"spot": "lawn"}, "en": {"n": "Haeyangi droplet", "d": "Haeyangi, the mascot picked from 108 entries in a 2023 national contest, shaped like a drop of seawater.", "h": "The lawn where the water-drop mascot rolled around"}, "h": "물방울 마스코트가 뒹굴던 풀밭"},
+  {"id": "gullfeather", "icon": "🪶", "n": "괭이갈매기 깃털", "d": "학교 상징 새 괭이갈매기가 떨어뜨린 깃털. 진짜 갈매기는 캠퍼스 어디에나 있다.", "at": {"area": "^아치해변$", "spot": "beach"}, "en": {"n": "Black-tailed gull feather", "d": "Dropped by the school's symbol bird. Real gulls are everywhere on campus.", "h": "A little beach on the island, within earshot of the waves"}, "h": "파도 소리 들리는 섬 안 작은 해변"},
+  {"id": "shellmound", "icon": "🐚", "n": "조도 패총 조개껍데기", "d": "대학본부 자리 조개더미를 떠올리게 하는 조개껍데기. 진짜 유물은 박물관에 있다.", "at": {"near": "^대학본부$"}, "en": {"n": "Jodo shell mound shell", "d": "A shell that recalls the ancient shell mound under the Administration Building. The real finds are in a museum.", "h": "The building site where a 2,000-year-old shell mound turned up"}, "h": "2천 년 전 조개더미가 나온 건물 터"},
+  {"id": "combpottery", "icon": "🏺", "n": "빗살무늬 토기 조각 모형", "d": "섬에서 나온 신석기 토기 흔적을 본뜬 모형 조각.", "at": {"near": "^도서관$"}, "en": {"n": "Comb pattern pottery replica", "d": "A replica shard modeled on Neolithic pottery traces found on the island.", "h": "Near the building where the only sound is turning pages"}, "h": "책장 넘기는 소리만 나는 건물 근처"},
+  {"id": "muralbrush", "icon": "🖌️", "n": "방파제 벽화 붓", "d": "한림제 방파제 길 벽화를 그리다 남은 붓. 물감이 아직 덜 말랐다.", "at": {"spot": "breakwater"}, "en": {"n": "Breakwater mural brush", "d": "A brush left over from painting the Hallimje breakwater murals. The paint isn't quite dry.", "h": "The painted causeway linking island and mainland"}, "h": "섬과 육지를 잇는 그림 그려진 둑길"},
+  {"id": "lifering", "icon": "🛟", "n": "한나라호 구명환", "d": "9천 톤 넘는 실습선의 이름이 적힌 구명환. 걸어 두기만 해도 든든하다.", "at": {"spot": "pier"}, "en": {"n": "Hannara life ring", "d": "A life ring printed with the name of the training ship of over nine thousand tons. Reassuring just to hang up.", "h": "The pier where the big ships tie up and rest"}, "h": "큰 배가 묶여 쉬는 부두"},
+  {"id": "compass", "icon": "🧭", "n": "항해 나침반", "d": "해사대학 실습실에서 흘러나온 작은 나침반. 길 잃을 일은 없겠다.", "at": {"near": "^해사대학관$"}, "en": {"n": "Navigation compass", "d": "A small compass that wandered out of a maritime sciences lab. No getting lost now.", "h": "Beside the building that trains people to sail ships"}, "h": "배를 모는 사람을 기르는 건물 곁"},
+  {"id": "capbadge", "icon": "🎖️", "n": "제복 모자 휘장", "d": "승선생활관 앞에서 주운 모자 휘장. 주인은 아침 점호에 늦지 않았기를.", "at": {"near": "승선생활관$"}, "en": {"n": "Uniform cap badge", "d": "Found outside the cadet dormitory. Hope the owner made it to morning roll call.", "h": "Outside the hall with the earliest morning roll call"}, "h": "아침 점호가 제일 이른 생활관 앞"},
+  {"id": "arcadecoin", "icon": "🪙", "n": "축제 오락기 동전", "d": "아치 海스티벌 옛날 오락기 부스에서 쓰고 남은 동전.", "at": {"near": "^학생회관$"}, "en": {"n": "Festival arcade token", "d": "A leftover token from the retro arcade booth at the Archi Haestival.", "h": "The student building where festival booths crowd in"}, "h": "축제 부스가 몰리는 학생들 건물"},
+  {"id": "horseshoe", "icon": "🐎", "n": "절영마 말굽", "d": "그림자도 못 따라왔다는 영도 말의 전설을 담은 기념 말굽.", "at": {"spot": "peak"}, "en": {"n": "Jeoryeong horseshoe", "d": "A souvenir horseshoe for the legend of Yeongdo horses too fast for their own shadows.", "h": "The island summit with the whole harbor in view"}, "h": "항구가 한눈에 보이는 섬 꼭대기"},
+  {"id": "voyagecard", "icon": "✉️", "n": "원양 실습 엽서", "d": "먼 바다 실습 항해를 떠난 선배가 부친 엽서. 소인은 낯선 항구 이름이다.", "at": {"c": [102.5, 338.6]}, "en": {"n": "Ocean voyage postcard", "d": "A postcard from an upperclassman on a long ocean training voyage. The postmark names a faraway port.", "h": "A path that people bound for distant seas pass through"}, "h": "먼 바다로 떠나는 사람들이 지나는 길목"}
  ],
  "folks": [
   {
@@ -160,8 +160,10 @@
      "It's about 640 meters from Yeongdo to the island, but with paintings to look at it goes fast.",
      "The road was built in 1974 but only got its name in 2012. A late name makes it more lovable.",
      "I left a brush behind. If you see one with paint still wet, that's mine."
-    ]
-   }
+    ],
+    "after": ["Back from the memorial hall? Count how many times the school moved before reaching this island, and the road feels longer.", "Walk it again at sunset. The mural colors mix with the evening sky and look nothing like daytime."]
+   },
+   "after": ["기념회관까지 다녀왔어요? 섬에 닿기까지 이사를 몇 번 했는지 세다 보면 이 길이 더 길게 느껴져요.", "해 질 때 한 번 더 걸어 봐요. 벽화 색이 노을이랑 섞여서 낮이랑 딴판이에요."]
   },
   {
    "id": "cadet",
@@ -187,8 +189,10 @@
      "If you think of it as practicing ship life on land first, you feel less sleepy.",
      "Walk down to the training ship pier. Up close, Hannara looks less like a ship and more like a building.",
      "Oh, a junior lost a cap badge. If you see it, hang on to it."
-    ]
-   }
+    ],
+    "after": ["If you've seen the Hanbada, you've seen it. Next time come on departure day and give us a wave.", "I was seasick my whole first training trip. Now I can't sleep without the smell of the sea."]
+   },
+   "after": ["한바다호까지 봤으면 됐어. 다음엔 출항하는 날 와서 손 한번 흔들어 줘.", "나도 첫 실습 땐 멀미로 고생했어. 지금은 바다 냄새가 없으면 잠이 안 와."]
   },
   {
    "id": "festneighbor",
@@ -240,8 +244,10 @@
      "Black-tailed gulls fly right overhead. Being the school bird, they act like they own the place.",
      "Walk a loop up to the island's peak. You can see Busan Port and all the ships at once.",
      "I saw a feather drop a minute ago. It's yours."
-    ]
-   }
+    ],
+    "after": ["Went to the top? At sunset you can watch the harbor lights come on one by one.", "On summer evenings, sit on the beach rocks and your assignments wash away with the waves."]
+   },
+   "after": ["꼭대기 갔다 왔어? 해 질 때 가면 항구 불빛이 하나씩 켜지는 게 보여.", "여름 저녁엔 해변 바위에 앉아 있으면 과제 생각이 파도에 쓸려 가."]
   },
   {
    "id": "digvolunteer",
