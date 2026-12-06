@@ -164,6 +164,21 @@
    "rx": "개교50주년 기념회관",
    "t": "기념회관 앞에 서면 진해에서 시작한 학교가 여기까지 온 길이 떠올라요.",
    "en": "Standing at the anniversary hall, I think of the long road from Jinhae to here."
+  },
+  {
+   "rx": "도서관 신관",
+   "t": "신관은 지상 4층이고 본관과 2층, 3층에서 이어져요. 스터디룸에서 팀 과제 준비하기 좋겠어요.",
+   "en": "The annex has four above-ground floors and links to the main library on floors two and three. Its study rooms would be great for group projects."
+  },
+  {
+   "rx": "공대1호관|종합연구관",
+   "t": "우리 가상 캡스톤 팀은 항해 시뮬레이터를 만들고 있어요. 화면 속 바람부터 제대로 재현해야죠.",
+   "en": "Our fictional capstone team is building a navigation simulator. First, we need to get the virtual wind right."
+  },
+  {
+   "rx": "학생회관",
+   "t": "모의 발표에서 가장 많이 받은 질문은 실패한 실험도 기록했냐는 거였어요. 다음엔 꼭 챙겨야죠.",
+   "en": "The most common question at our mock presentation was whether we logged failed experiments. We won't forget next time."
   }
  ],
  "seasons": [

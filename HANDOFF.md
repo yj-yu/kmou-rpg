@@ -53,3 +53,7 @@
 
 ## 캠퍼스 랜드마크
 - `campus-landmarks.js` + `SCHOOL.landmarks`: 정문, 시계탑, 석탑, 조형물 등 대표 랜드마크를 실제 OSM 자리에. 자세한 것은 `docs/LANDMARKS.md`.
+
+## 2026-12-07 아치섬 콘텐츠와 지도
+- 학교별 역할 harbor_capstone(5단계, 완료 180 XP), 주변 대사 3개 한영 추가. 도서관 신관 4층/추정 16.4m로 campus.json과 tools/site.json 일치. 근거 docs/CONTENT.md. 기존 역할 순서와 저장키, 지도 윤곽, 공용 코드 유지.
+- 기준 main 76bc13b4cbd8cde0c29c4145fff6984e99d20bb1, 데이터 검증 31개 통과. 로컬 브라우저 및 실기기 미검증. 다음: 새 Pages 결과와 신관 접근 시점 캡처, 연결 통로의 위치 및 높이 확인 후 모델 보강.
